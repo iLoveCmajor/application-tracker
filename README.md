@@ -1,7 +1,8 @@
 # Application Tracker
 
 A single-user web app for tracking job applications through stages, with automatic follow-up dates
-and funnel numbers. Final project for [AI Dev Tools Zoomcamp 2026](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp).
+and funnel numbers. Final project for [AI Dev Tools Zoomcamp 2026](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp)
+([certificate](https://certificate.datatalks.club/ai-dev-tools/2026/c801ec8726a46df0b42db6cdc36764e07ece803d.pdf)).
 
 **Live app:** https://application-tracker-kvn5.onrender.com (free tier: it sleeps after 15 minutes idle, so the first request takes about a minute)
 
