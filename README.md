@@ -3,7 +3,10 @@
 A single-user web app for tracking job applications through stages, with automatic follow-up dates
 and funnel numbers. Final project for [AI Dev Tools Zoomcamp 2026](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp).
 
-**Live app:** https://application-tracker-kvn5.onrender.com (free tier: it sleeps after 15 minutes idle, so the first request takes about a minute)
+**Live app:** offline since December 2026. The course is over, and the free Render database expired, so the
+Render services are suspended and the hourly Smoke check is disabled. Run it locally with
+`docker compose up` (http://localhost:8080), or re-create the deployment as described in
+[Deployment](#deployment).
 
 ## The problem
 
@@ -317,8 +320,8 @@ Demos (after the setup; the runs above came from these steps):
 
 ## Deployment
 
-The app is deployed on [Render](https://render.com) at
-<https://application-tracker-kvn5.onrender.com>: a free web service built from the root
+The app was deployed on [Render](https://render.com) at
+<https://application-tracker-kvn5.onrender.com> (offline since December 2026): a free web service built from the root
 `Dockerfile`, with a free Render Postgres. [`render.yaml`](render.yaml) describes both.
 
 Deploys go through CI only. Render's own auto-deploy is off; the `deploy-prod` job in
@@ -480,12 +483,11 @@ These are open and known, not hidden:
 - [#37](https://github.com/iLoveCmajor/application-tracker/issues/37): the responder's pull request
   should flag changed test files for the reviewer, and its `Read` deny rules were never checked
   against the live CLI.
-- **The free Render database expires around 2026-12-16.** A free Render Postgres lasts 30 days from
-  creation (see Free tier limits), and this one was created on 2026-11-16, so it expires about
-  2026-12-16. Confirm the exact date in the Render dashboard. After that date the live app and the
-  Smoke workflow fail until the database is replaced: create a new database from the Blueprint, set
+- **The live deployment is retired.** The free Render database expired around 2026-12-16 and was not
+  replaced: the course is over. Both Render services are suspended and the Smoke workflow is disabled
+  (re-enable it on the Actions tab). To bring it back: create a new database from the Blueprint, set
   `DATABASE_URL` to its connection string on both services (`application-tracker` and
-  `application-tracker-dev`, which share one database), and redeploy both.
+  `application-tracker-dev`, which share one database), resume and redeploy both, and enable Smoke.
 
 ## How it was built
 
